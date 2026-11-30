@@ -85,13 +85,17 @@ plt.axis('off')
 ```
 ## Output
 Original Image
+
 <img width="578" height="610" alt="Screenshot 2026-11-30 143720" src="https://github.com/user-attachments/assets/b7d6e6d5-6f5c-438a-b9ba-99d8ba3eb140" />
+
 
 A text image containing characters is displayed.
 The image serves as the input for morphological processing.
 
 Erosion
+
 <img width="578" height="608" alt="Screenshot 2026-11-30 143728" src="https://github.com/user-attachments/assets/f6bf9b16-c0c3-419a-9c61-4b0141ea01e3" />
+
 
 Original image is displayed.
 Eroded image is displayed.
@@ -99,7 +103,9 @@ The thickness of the characters is reduced.
 Object boundaries shrink inward.
 
 Dilation
+
 <img width="577" height="608" alt="Screenshot 2026-11-30 143735" src="https://github.com/user-attachments/assets/c3adf82b-d38a-4d9b-adfe-fae27d48a935" />
+
 
 Original image is displayed.
 Dilated image is displayed.
